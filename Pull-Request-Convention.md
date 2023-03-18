@@ -9,3 +9,14 @@
   - 병합 커밋 메세지는 `type: 이슈명 (#이슈 번호)`이다.
   - [Commit Convention 참고](https://github.com/Att-ies/frontend/wiki/Commit-Convention)
 - Pull Request 완료 후 관련 브랜치는 삭제한다.
+
+Pull Request은 아래 Template 기반으로 작성한다.
+```
+## 🧑‍💻 PR 내용
+
+수정/추가한 내용을 적어주세요.
+
+## 📸 스크린샷
+
+스크린샷을 첨부해주세요.
+```
