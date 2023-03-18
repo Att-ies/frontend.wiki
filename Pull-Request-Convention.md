@@ -7,5 +7,5 @@
 - 내용은 이슈와 동일하므로 생략한다.
 - 한명 이상의 리뷰어가 확인하면, **Squash and Merge** 방식으로 병합한다.
   - 병합 커밋 메세지는 `type: 이슈명 (#이슈 번호)`이다.
-  - [Commit Convention 참고]()
+  - [Commit Convention 참고](https://github.com/Att-ies/frontend/wiki/Commit-Convention)
 - Pull Request 완료 후 관련 브랜치는 삭제한다.
